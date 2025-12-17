@@ -1,0 +1,22 @@
+{
+  "name": "strict-prime-identifier",
+  "version": "1.1.1",
+  "description": "Strict integer validation and hybrid prime identification using BigInt",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "prime",
+    "is-prime",
+    "bigint",
+    "math",
+    "validation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/orin00/strict-prime-identifier.git"
+  },
+  "author": "orin00",
+  "license": "MIT"
+}
